@@ -1,0 +1,3 @@
+Are you looking for Health Card? Bajaj Finserv health introduces [Health EMI Network Card](https://href.li/?https://www.bajajfinservhealth.in/emi-network-health-emi-card) that offers coverage Upto ₹ 4 Lacs, unlimited tale consultations, preventive health checkups & much more. If you are interested contact our well expert customer executive they will assist you.
+
+![](https://www.bajajfinservhealth.in/emi-network-health-emi-card)
